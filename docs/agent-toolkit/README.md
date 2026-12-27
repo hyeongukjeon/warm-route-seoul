@@ -20,5 +20,6 @@ This page records what was installed and what the skill was used for. Account nu
 | 2026-12-27 | Page for a parent (large type, link, print) and one more preview deploy | none new | The same `deploy --prebuilt` steps and the rule to wait for a person before production. The page itself needed no backend change |
 | 2026-12-27 | Citywide gap map, 176 more remarks turned into opening rules, data reloaded, two more preview deploys | none new | `deploy --prebuilt` again. The new hours fit the existing tables, so no migration was needed, and the map asks the same `open_shelters` function as the planner |
 | 2026-12-28 | Long place names shown in full on the parent's page, on paper and on the map, and one more preview deploy | none new | `deploy --prebuilt` again, with no environment named so it goes to preview. The deploy itself reported that no migration was needed |
+| 2026-12-28 | First production deploy, after a person said yes to it | `backend-deploy`, `backend-environments`, `deployment-ci-cd` | `deploy --prebuilt -e production`, and the fact that production starts with an empty database: its own load, its own build with its own backend address, then a second deploy. All 404,960 answers were compared again with production |
 
 Command output of the first deploy: [02-first-deploy.log](02-first-deploy.log)

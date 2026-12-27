@@ -2,7 +2,7 @@
 
 A winter walk across Seoul, past shelters whose doors will still be open when you get there.
 
-**Open the app:** https://preview-rigk--warm-route-seoul.amplify.app (no sign-in, Korean and English)
+**Open the app:** https://warm-route-seoul.amplify.app (no sign-in, Korean and English)
 
 ![The planner: two ways to walk from Bokjeong Senior Center to Tapgol Park, and the departure times below](docs/images/planner.jpg)
 
@@ -23,7 +23,7 @@ still walks alone.
   again. It also prints on one page. The start and the destination travel only in the part of the link after `#`, which
   browsers do not send to the server.
 - **Gap map.** For district staff: which streets of Seoul have no open shelter within a 400 m walk, hour by hour, and
-  which closed doors would help most if they opened. Open it at [`#gaps`](https://preview-rigk--warm-route-seoul.amplify.app/#gaps).
+  which closed doors would help most if they opened. Open it at [`#gaps`](https://warm-route-seoul.amplify.app/#gaps).
 
 The example in the picture, on Tuesday 29 December 2026 at 0.7 m/s with 5 minutes in each shelter:
 
@@ -129,7 +129,16 @@ You need the AWS CLI (built with 2.44.8) and `aws login`. This creates an app ca
    aws amplifygen3 deploy --prebuilt
    ```
 
-`production` has a database of its own that starts empty, so it needs its own values, its own load and its own build.
+`production` has a database of its own that starts empty, so it needs its own load and its own build. Deploy once with
+`-e production`, save its two values in `.env.live` together with `AWS_REGION=<your region>` (production's address does not
+name one), then:
+
+```bash
+node --env-file=.env.live scripts/load_db.ts
+node --env-file=.env.live scripts/check_db_parity.ts
+node --env-file=.env.live node_modules/vite/bin/vite.js build
+aws amplifygen3 deploy --prebuilt -e production
+```
 
 On the free plan the backend pauses after 7 days without use, and visitors cannot wake it. A paused one comes back with:
 
