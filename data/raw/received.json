@@ -1,0 +1,16 @@
+{
+  "shelters": {
+    "file": "shelters_OA-21066.csv",
+    "received": "2026-12-27T01:44:15+09:00",
+    "bytes": 610544,
+    "rows": 2531,
+    "sha256": "b0b0b35c33c61b4c2ffdffa373b74c531d28d51e58b40e3816c56b8eb4089b73"
+  },
+  "walk": {
+    "file": "walk_jongno_OA-21208.csv",
+    "received": "2026-12-27T01:44:19+09:00",
+    "bytes": 4600992,
+    "rows": 19266,
+    "sha256": "7938ba2337c1e34e50c259fcf5951c5f097abbb0c058188b1c27c7abf0d1cf41"
+  }
+}

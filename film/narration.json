@@ -1,0 +1,29 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "say": { "Tapgol": "Tahp-gohl" },
+  "scenes": [
+    { "id": "01-opening", "at": [0.1, 1.85, 4.75, 6.6, 8.45], "length": 10.0,
+      "text": "This is Seoul in winter. At nine, the shelters open. At four, the banks close. At six, the public offices. Then, almost nothing." },
+    { "id": "02-problem",
+      "text": "Each of those lights was a street with an open shelter nearby. Seoul lists about twenty-five hundred of them. Community centers, bank branches, libraries. The city publishes where they are. But when it's freezing, where isn't enough. You need to know if the door will still be open when you get there." },
+    { "id": "03-title",
+      "text": "That's why I built Warm Route Seoul, for the AWS Amplify Your Ideas Competition." },
+    { "id": "04-two-ways",
+      "text": "Say your mother is in her seventies, and she's walking to Tapgol Park. The shortest way keeps her outside for more than twelve hundred meters without a break. At an older person's pace, that's almost half an hour in the cold. The warm route is about three hundred meters longer, but it takes her past three open doors. Now the longest stretch outside is under six hundred." },
+    { "id": "05-clock",
+      "text": "Here's the part I didn't expect. Leave at three, and it stays under six hundred meters. Leave forty minutes later, and it's over a thousand. The banks close at four, and she'd get there seven minutes too late. So the app checks every door at the minute she'd arrive, not the minute she leaves." },
+    { "id": "06-another-time",
+      "text": "This is a Saturday with a cold-wave advisory. At nine, no route helps, and the app says so. It offers nine fifty instead, when a door on the way is open." },
+    { "id": "07-letter",
+      "text": "Then you send it to her. There's nothing to install. She opens the link and sees big, simple steps. When to leave. Which door to go in. When to set off again. And the latest she can leave. Her start and destination stay inside the link. The server never stores them." },
+    { "id": "08-evidence",
+      "text": "Does it really help? I ran two thousand random walks through the old center of the city. On a Tuesday at ten, only nine percent kept the longest stretch under eight hundred meters. On warm routes, it was sixty percent. At seven in the evening? About one percent. No route can open a locked door." },
+    { "id": "09-gap-map",
+      "text": "So there's a second map, for the people who hold the keys. It shows district staff which streets have nothing open nearby, hour by hour. On a Saturday afternoon, that's ninety percent of them. And it shows which doors would help the most, if they stayed open." },
+    { "id": "10-build",
+      "text": "It all runs on Amplify's free plan. One command put the site and its Postgres database online. The database and the browser each work out the opening hours, and I compared over four hundred thousand answers. Not one was different. I built it with an AI coding agent and the Amplify skill, and so far it has cost nothing to run." },
+    { "id": "11-close", "length": 13.0,
+      "text": "These are the city's published hours. I haven't visited the doors, so please call ahead. I set out to make a map of places. It turned out to be a question of time. This is Warm Route Seoul." }
+  ]
+}

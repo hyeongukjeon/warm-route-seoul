@@ -1,0 +1,354 @@
+[
+ {
+  "id": "01-opening",
+  "start": 0.0,
+  "length": 10.0,
+  "lines": [
+   [
+    0.1,
+    1.34,
+    "This is Seoul in winter."
+   ],
+   [
+    1.85,
+    3.52,
+    "At nine, the shelters open."
+   ],
+   [
+    4.75,
+    6.11,
+    "At four, the banks close."
+   ],
+   [
+    6.6,
+    8.33,
+    "At six, the public offices."
+   ],
+   [
+    8.45,
+    9.76,
+    "Then, almost nothing."
+   ]
+  ]
+ },
+ {
+  "id": "02-problem",
+  "start": 10.0,
+  "length": 17.2,
+  "lines": [
+   [
+    10.0,
+    13.43,
+    "Each of those lights was a street with an open shelter nearby."
+   ],
+   [
+    13.71,
+    15.94,
+    "Seoul lists about twenty-five hundred of them."
+   ],
+   [
+    16.22,
+    18.87,
+    "Community centers, bank branches, libraries."
+   ],
+   [
+    19.15,
+    20.8,
+    "The city publishes where they are."
+   ],
+   [
+    21.08,
+    23.09,
+    "But when it's freezing, where isn't enough."
+   ],
+   [
+    23.37,
+    26.5,
+    "You need to know if the door will still be open when you get there."
+   ]
+  ]
+ },
+ {
+  "id": "03-title",
+  "start": 27.2,
+  "length": 6.21,
+  "lines": [
+   [
+    27.2,
+    32.71,
+    "That's why I built Warm Route Seoul, for the AWS Amplify Your Ideas Competition."
+   ]
+  ]
+ },
+ {
+  "id": "04-two-ways",
+  "start": 33.41,
+  "length": 22.1,
+  "lines": [
+   [
+    33.41,
+    37.46,
+    "Say your mother is in her seventies, and she's walking to Tapgol Park."
+   ],
+   [
+    37.74,
+    42.37,
+    "The shortest way keeps her outside for more than twelve hundred meters without a break."
+   ],
+   [
+    42.65,
+    46.15,
+    "At an older person's pace, that's almost half an hour in the cold."
+   ],
+   [
+    46.43,
+    51.55,
+    "The warm route is about three hundred meters longer, but it takes her past three open doors."
+   ],
+   [
+    51.83,
+    54.81,
+    "Now the longest stretch outside is under six hundred."
+   ]
+  ]
+ },
+ {
+  "id": "05-clock",
+  "start": 55.51,
+  "length": 16.35,
+  "lines": [
+   [
+    55.51,
+    57.12,
+    "Here's the part I didn't expect."
+   ],
+   [
+    57.4,
+    60.27,
+    "Leave at three, and it stays under six hundred meters."
+   ],
+   [
+    60.55,
+    63.33,
+    "Leave forty minutes later, and it's over a thousand."
+   ],
+   [
+    63.61,
+    66.87,
+    "The banks close at four, and she'd get there seven minutes too late."
+   ],
+   [
+    67.15,
+    71.17,
+    "So the app checks every door at the minute she'd arrive, not the minute she leaves."
+   ]
+  ]
+ },
+ {
+  "id": "06-another-time",
+  "start": 71.87,
+  "length": 10.02,
+  "lines": [
+   [
+    71.87,
+    74.54,
+    "This is a Saturday with a cold-wave advisory."
+   ],
+   [
+    74.82,
+    77.28,
+    "At nine, no route helps, and the app says so."
+   ],
+   [
+    77.56,
+    81.19,
+    "It offers nine fifty instead, when a door on the way is open."
+   ]
+  ]
+ },
+ {
+  "id": "07-letter",
+  "start": 81.89,
+  "length": 16.82,
+  "lines": [
+   [
+    81.89,
+    83.05,
+    "Then you send it to her."
+   ],
+   [
+    83.33,
+    84.68,
+    "There's nothing to install."
+   ],
+   [
+    84.96,
+    87.67,
+    "She opens the link and sees big, simple steps."
+   ],
+   [
+    87.95,
+    88.73,
+    "When to leave."
+   ],
+   [
+    89.01,
+    90.19,
+    "Which door to go in."
+   ],
+   [
+    90.47,
+    91.57,
+    "When to set off again."
+   ],
+   [
+    91.85,
+    93.27,
+    "And the latest she can leave."
+   ],
+   [
+    93.55,
+    96.24,
+    "Her start and destination stay inside the link."
+   ],
+   [
+    96.52,
+    98.01,
+    "The server never stores them."
+   ]
+  ]
+ },
+ {
+  "id": "08-evidence",
+  "start": 98.71,
+  "length": 18.61,
+  "lines": [
+   [
+    98.71,
+    99.74,
+    "Does it really help?"
+   ],
+   [
+    100.02,
+    103.84,
+    "I ran two thousand random walks through the old center of the city."
+   ],
+   [
+    104.12,
+    109.25,
+    "On a Tuesday at ten, only nine percent kept the longest stretch under eight hundred meters."
+   ],
+   [
+    109.53,
+    111.61,
+    "On warm routes, it was sixty percent."
+   ],
+   [
+    111.89,
+    113.14,
+    "At seven in the evening?"
+   ],
+   [
+    113.42,
+    114.52,
+    "About one percent."
+   ],
+   [
+    114.8,
+    116.62,
+    "No route can open a locked door."
+   ]
+  ]
+ },
+ {
+  "id": "09-gap-map",
+  "start": 117.32,
+  "length": 15.0,
+  "lines": [
+   [
+    117.32,
+    120.3,
+    "So there's a second map, for the people who hold the keys."
+   ],
+   [
+    120.58,
+    124.84,
+    "It shows district staff which streets have nothing open nearby, hour by hour."
+   ],
+   [
+    125.12,
+    128.01,
+    "On a Saturday afternoon, that's ninety percent of them."
+   ],
+   [
+    128.29,
+    131.62,
+    "And it shows which doors would help the most, if they stayed open."
+   ]
+  ]
+ },
+ {
+  "id": "10-build",
+  "start": 132.32,
+  "length": 21.33,
+  "lines": [
+   [
+    132.32,
+    134.48,
+    "It all runs on Amplify's free plan."
+   ],
+   [
+    134.76,
+    138.21,
+    "One command put the site and its Postgres database online."
+   ],
+   [
+    138.49,
+    144.98,
+    "The database and the browser each work out the opening hours, and I compared over four hundred thousand answers."
+   ],
+   [
+    145.26,
+    146.48,
+    "Not one was different."
+   ],
+   [
+    146.76,
+    152.95,
+    "I built it with an AI coding agent and the Amplify skill, and so far it has cost nothing to run."
+   ]
+  ]
+ },
+ {
+  "id": "11-close",
+  "start": 153.65,
+  "length": 13.0,
+  "lines": [
+   [
+    153.65,
+    155.48,
+    "These are the city's published hours."
+   ],
+   [
+    155.76,
+    158.47,
+    "I haven't visited the doors, so please call ahead."
+   ],
+   [
+    158.75,
+    160.68,
+    "I set out to make a map of places."
+   ],
+   [
+    160.96,
+    162.76,
+    "It turned out to be a question of time."
+   ],
+   [
+    163.04,
+    164.37,
+    "This is Warm Route Seoul."
+   ]
+  ]
+ }
+]

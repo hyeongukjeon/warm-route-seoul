@@ -1,0 +1,16 @@
+{
+  "extends": "../tsconfig.app.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false,
+    "tsBuildInfoFile": null
+  },
+  "include": [
+    "*.ts",
+    "scenes/*.ts",
+    "../src/vite-env.d.ts"
+  ],
+  "exclude": [
+    "vite.config.ts"
+  ]
+}

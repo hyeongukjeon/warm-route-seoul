@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# The record of the first deploy is part of the project
+!docs/agent-toolkit/*.log
+
+# 110 MB of city files that scripts/fetch_walk_all.py downloads again
+data/raw/walk/
+
+# Secrets and local state
+.env
+.env.*
+.secrets/
+amplify.local.json
+.amplify/
+
+/amplify.local.json

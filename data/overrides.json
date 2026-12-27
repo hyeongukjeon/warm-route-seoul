@@ -1,0 +1,17 @@
+{
+  "note": "Places where an official notice says something the city file does not. Each entry replaces the hours built from the file.",
+  "shelters": {
+    "50": {
+      "name": "종로구청사",
+      "source": "https://blog.naver.com/jongno0401/224488152638",
+      "checked": "2026-12-27",
+      "reason": "The district notice lists 09:00-18:00 on weekdays and days off, and 24 hours while a cold-wave advisory is in force. The file has weekday base hours only.",
+      "hours": [
+        { "days": [1, 2, 3, 4, 5, 6, 7], "open": "09:00", "close": "18:00" },
+        { "days": [1, 2, 3, 4, 5, 6, 7], "open": "00:00", "close": "24:00", "advisory": true },
+        { "holiday": true, "open": "09:00", "close": "18:00" },
+        { "holiday": true, "open": "00:00", "close": "24:00", "advisory": true }
+      ]
+    }
+  }
+}

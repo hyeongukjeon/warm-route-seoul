@@ -1,0 +1,264 @@
+{
+ "source": "OpenStreetMap contributors (ODbL), Overpass API",
+ "received": "2026-12-26T16:50:00Z",
+ "stations": [
+  {
+   "name": "경복궁역",
+   "en": "Gyeongbokgung Station",
+   "lat": 37.575787,
+   "lon": 126.973526
+  },
+  {
+   "name": "광화문역",
+   "en": "Gwanghwamun Station",
+   "lat": 37.571616,
+   "lon": 126.976903
+  },
+  {
+   "name": "길음역",
+   "en": "Gireum Station",
+   "lat": 37.60316,
+   "lon": 127.024852
+  },
+  {
+   "name": "독립문역",
+   "en": "Dongnimmun Station",
+   "lat": 37.574558,
+   "lon": 126.957836
+  },
+  {
+   "name": "동대문역",
+   "en": "Dongdaemun Station",
+   "lat": 37.571236,
+   "lon": 127.010486
+  },
+  {
+   "name": "동대문역사문화공원역",
+   "en": "Dongdaemun History & Culture Park Station",
+   "lat": 37.565138,
+   "lon": 127.007805
+  },
+  {
+   "name": "동대입구역",
+   "en": "Dongguk Univ. Station",
+   "lat": 37.559061,
+   "lon": 127.005727
+  },
+  {
+   "name": "동묘앞역",
+   "en": "Dongmyo Station",
+   "lat": 37.572925,
+   "lon": 127.016547
+  },
+  {
+   "name": "명동역",
+   "en": "Myeongdong Station",
+   "lat": 37.560898,
+   "lon": 126.986376
+  },
+  {
+   "name": "무악재역",
+   "en": "Muakjae Station",
+   "lat": 37.582317,
+   "lon": 126.95035
+  },
+  {
+   "name": "미아역",
+   "en": "Mia Station",
+   "lat": 37.626494,
+   "lon": 127.026109
+  },
+  {
+   "name": "보문역",
+   "en": "Bomun Station",
+   "lat": 37.585152,
+   "lon": 127.019444
+  },
+  {
+   "name": "북한산보국문역",
+   "en": "Bukhansan Bogungmun Station",
+   "lat": 37.61218,
+   "lon": 127.008174
+  },
+  {
+   "name": "삼양역",
+   "en": "Samyang Station",
+   "lat": 37.626923,
+   "lon": 127.018176
+  },
+  {
+   "name": "삼양사거리역",
+   "en": "Samyang Sageori Station",
+   "lat": 37.621199,
+   "lon": 127.020492
+  },
+  {
+   "name": "상왕십리역",
+   "en": "Sangwangsimni Station",
+   "lat": 37.564391,
+   "lon": 127.029251
+  },
+  {
+   "name": "서대문역",
+   "en": "Seodaemun Station",
+   "lat": 37.565795,
+   "lon": 126.966635
+  },
+  {
+   "name": "서울역",
+   "en": "Seoul Station",
+   "lat": 37.555745,
+   "lon": 126.972473
+  },
+  {
+   "name": "성신여대입구역",
+   "en": "Sungshin Women's University Station",
+   "lat": 37.592547,
+   "lon": 127.016503
+  },
+  {
+   "name": "솔샘역",
+   "en": "Solsaem Station",
+   "lat": 37.620166,
+   "lon": 127.013841
+  },
+  {
+   "name": "시청역",
+   "en": "City Hall Station",
+   "lat": 37.564403,
+   "lon": 126.975963
+  },
+  {
+   "name": "신당역",
+   "en": "Sindang Station",
+   "lat": 37.565778,
+   "lon": 127.017939
+  },
+  {
+   "name": "신설동역",
+   "en": "Sinseol-dong Station",
+   "lat": 37.575522,
+   "lon": 127.024433
+  },
+  {
+   "name": "아현역",
+   "en": "Ahyeon Station",
+   "lat": 37.557431,
+   "lon": 126.956121
+  },
+  {
+   "name": "안국역",
+   "en": "Anguk Station",
+   "lat": 37.576828,
+   "lon": 126.986171
+  },
+  {
+   "name": "안암역",
+   "en": "Anam Station",
+   "lat": 37.586269,
+   "lon": 127.029278
+  },
+  {
+   "name": "을지로3가역",
+   "en": "Euljiro 3-ga Station",
+   "lat": 37.566424,
+   "lon": 126.992443
+  },
+  {
+   "name": "을지로4가역",
+   "en": "Euljiro 4-ga Station",
+   "lat": 37.566643,
+   "lon": 126.998169
+  },
+  {
+   "name": "을지로입구역",
+   "en": "Euljiro 1-ga Station",
+   "lat": 37.565949,
+   "lon": 126.982617
+  },
+  {
+   "name": "이대역",
+   "en": "Ewha Womans Univ. Station",
+   "lat": 37.556773,
+   "lon": 126.945835
+  },
+  {
+   "name": "정릉역",
+   "en": "Jeongneung Station",
+   "lat": 37.602829,
+   "lon": 127.013355
+  },
+  {
+   "name": "종각역",
+   "en": "Jonggak Station",
+   "lat": 37.570175,
+   "lon": 126.983183
+  },
+  {
+   "name": "종로3가역",
+   "en": "Jongno 3-ga Station",
+   "lat": 37.571493,
+   "lon": 126.9915
+  },
+  {
+   "name": "종로5가역",
+   "en": "Jongno 5-ga Station",
+   "lat": 37.570987,
+   "lon": 127.002022
+  },
+  {
+   "name": "창신역",
+   "en": "Changsin Station",
+   "lat": 37.579804,
+   "lon": 127.015247
+  },
+  {
+   "name": "청구역",
+   "en": "Cheonggu Station",
+   "lat": 37.560231,
+   "lon": 127.013778
+  },
+  {
+   "name": "충무로역",
+   "en": "Chungmuro Station",
+   "lat": 37.561344,
+   "lon": 126.99425
+  },
+  {
+   "name": "충정로역",
+   "en": "Chungjeongno Station",
+   "lat": 37.559394,
+   "lon": 126.962919
+  },
+  {
+   "name": "한성대입구역",
+   "en": "Hansung University Station",
+   "lat": 37.588468,
+   "lon": 127.006109
+  },
+  {
+   "name": "행당역",
+   "en": "Haengdang Station",
+   "lat": 37.557606,
+   "lon": 127.029993
+  },
+  {
+   "name": "혜화역",
+   "en": "Hyehwa Station",
+   "lat": 37.582138,
+   "lon": 127.001953
+  },
+  {
+   "name": "화계역",
+   "en": "Hwagye Station",
+   "lat": 37.634027,
+   "lon": 127.017489
+  },
+  {
+   "name": "회현역",
+   "en": "Hoehyeon Station",
+   "lat": 37.558698,
+   "lon": 126.978417
+  }
+ ]
+}

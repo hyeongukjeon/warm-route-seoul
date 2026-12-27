@@ -1,0 +1,27 @@
+# The free plan pauses a backend after 7 days without use, and visitors cannot wake it.
+# This asks the database for the time once a day. A failed run shows that the backend is away.
+name: Keep the backend awake
+
+on:
+  schedule:
+    - cron: '17 22 * * *' # 07:17 in Seoul
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ask the database for the time
+        # Both values are public: every visitor's browser has them.
+        env:
+          URL: ${{ vars.AMPLIFY_BACKEND_URL }}
+          KEY: ${{ vars.AMPLIFY_BACKEND_PUBLISHABLE_KEY }}
+        run: |
+          answer=$(curl --fail-with-body --silent --show-error --retry 4 --retry-all-errors --max-time 30 \
+            --request POST --header "apikey: $KEY" --header 'Content-Type: application/json' --data '{}' \
+            "$URL/rest/rpc/service_ping")
+          echo "$answer"
+          jq --exit-status '.ok == true' <<< "$answer"
