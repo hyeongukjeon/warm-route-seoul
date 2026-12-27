@@ -88,7 +88,7 @@ npm ci
 npm run dev
 ```
 
-Everything works except the check against the database. The tests need no network either:
+Everything works except the check against the database. The tests run offline:
 
 ```bash
 npm test
